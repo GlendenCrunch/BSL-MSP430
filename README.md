@@ -4,7 +4,7 @@
 + For MAX232CPE from China capacitor С6 = 48 uF, otherwise it is not needed
 + Circuit:
 
-![alt text](https://github.com/GlendenCrunch/ftdi-rs232-bsl/blob/main/image/circuit.png)
+![alt text](https://github.com/GlendenCrunch/ftdi-rs232-bsl/blob/main/image/circuit.jpg)
 
 + Package:
 
